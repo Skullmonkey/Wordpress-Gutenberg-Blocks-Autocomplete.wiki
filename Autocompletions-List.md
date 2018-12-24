@@ -28,7 +28,7 @@ All autocompletions are prefaced by "wp". If you don't have the popup that shows
 
 **Page Break block:** wppb, wppage, wppagebreak
 
-**Seperator (Horizontal Rule) block:** wpseperator, wphr
+**Separator (Horizontal Rule) block:** wpseparator, wphr
 
 **Spacer block:** wpspacer
 
@@ -41,7 +41,7 @@ All autocompletions are prefaced by "wp". If you don't have the popup that shows
 
 
 ===========================================
-Not implemented because I believe stock uses would cause a hinderance or it would be easier to add it in the editor and copy it over:
+Not implemented because I believe stock uses would cause a hindrance or it would be easier to add it in the editor and copy it over:
 
 Audio
 Image
@@ -55,4 +55,4 @@ Media and Text
 Shortcode (Idk what it does yet).
 
 Embeds:
-All. I need to play with them to see how I can make them consistant.
+All. I need to play with them to see how I can make them consistent.
