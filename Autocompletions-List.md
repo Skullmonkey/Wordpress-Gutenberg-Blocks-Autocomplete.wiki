@@ -40,19 +40,19 @@ All autocompletions are prefaced by "wp". If you don't have the popup that shows
 
 
 
-===========================================
+===========================================\
 Not implemented because I believe stock uses would cause a hindrance or it would be easier to add it in the editor and copy it over:
 
-Audio
-Image
-Gallery
-Cover
-File
-Video
-Classic
-Columns
-Media and Text
-Shortcode (Idk what it does yet).
+Audio\
+Image\
+Gallery\
+Cover\
+File\
+Video\
+Classic\
+Columns\
+Media and Text\
+Shortcode (Idk what it does yet).\
 
-Embeds:
+Embeds:\
 All. I need to play with them to see how I can make them consistent.
