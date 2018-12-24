@@ -52,7 +52,7 @@ Video\
 Classic\
 Columns\
 Media and Text\
-Shortcode (Idk what it does yet).\
+Shortcode (Idk what it does yet).
 
 Embeds:\
 All. I need to play with them to see how I can make them consistent.
